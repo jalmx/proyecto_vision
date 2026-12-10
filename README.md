@@ -7,6 +7,7 @@ Este sistema automatiza la clasificación visual de fotografías digitales en tr
 ## Requisitos de software y hardware
 
 ### Software
+
 * **Sistema Operativo:** Linux, macOS o Windows (con soporte para Python 3.9 – 3.13).
 * **Lenguaje:** Python 3.9 o superior.
 * **Librerías principales:**
@@ -15,9 +16,8 @@ Este sistema automatiza la clasificación visual de fotografías digitales en tr
   * `matplotlib` (generación del gráfico comparativo de resultados)
 
 ### Hardware
-* **Mínimo (Inferencia en CPU):** Procesador x86_64 de 2 núcleos y 4 GB de RAM (suficiente para inferencia individual con imágenes redimensionadas a `96x96` píxeles).
-* **Recomendado (Opcional):** GPU compatible con CUDA/ROCm si se desea acelerar la carga del entorno TensorFlow o escalar a lotes de imágenes más grandes.
 
+* **Mínimo (Inferencia en CPU):** Procesador x86_64 de 2 núcleos y 4 GB de RAM (suficiente para inferencia individual con imágenes redimensionadas a `96x96` píxeles).
 
 ## Pasos de instalación
 
